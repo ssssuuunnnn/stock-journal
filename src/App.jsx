@@ -361,7 +361,7 @@ export default function App() {
         {' · '}
         <a
           className="footer-link"
-          href={`mailto:sun889999@gmail.com?subject=${encodeURIComponent('存股日記回饋')}`}
+          href={`mailto:contact@sunkuo.cc?subject=${encodeURIComponent('存股日記回饋')}`}
         >
           意見回饋
         </a>
